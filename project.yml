@@ -1,0 +1,14 @@
+name: FakeCall
+options:
+  bundleIdPrefix: com.example
+targets:
+  FakeCall:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [FakeCall]
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
