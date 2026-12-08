@@ -6,7 +6,7 @@ targets:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
-    sources: [Fake-Call-iOS]
+    sources: [Fake call]
     settings:
       base:
         GENERATE_INFOPLIST_FILE: YES
